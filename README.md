@@ -1,32 +1,19 @@
 # TopPick
 
-TopPick is a library of conversation topics for language learners. It helps learners find something to talk about when practicing with a language partner.
+TopPick is a conversation topic library for language learners. I founded it to help learners spend less time figuring out what to talk about and more time speaking with a language partner.
 
-I founded TopPick to make it easier to start conversations and spend more time speaking the language you’re learning.
+[Explore TopPick](https://www.toppicklanguages.com/)
 
-## What it does
+## How to use it
 
-- Lets learners browse conversation topics before meeting with a language partner.
-- Helps learners choose a topic and use it to start a conversation.
+1. Pick a topic that interests you navigating in the library or using the toppick picker by click the icon in the bottom-right corner.
+2. Open the topic to explore its discussion questions, sample answers, and related resources.
+3. Bring a question to your next language exchange to get the conversation started.
 
-## How it works
+## Product demo
 
-┌────────────────────────┐  ┌───────────────────────┐  ┌───────────────────────────┐
-│ Learner browses topics │  │ Learner picks a topic │  │ Conversation gets started │
-└┬───────────────────────┘  └┬─┬────────────────────┘  └┬──────────────────────────┘
- │                           ▲ │                        ▲
- │                           │ │                        │
- │                           │ │                        │
- │                           │ │                        │
- └───────────────────────────┘ │                        │
-                               │                        │
-                               └────────────────────────┘
+https://github.com/user-attachments/assets/a2d21e86-26be-4cc1-b36c-97bf31b7ab8b
 
 ## About this repository
 
-This repository contains the TopPick product demo and engineering case study. The application source code is private.
-Visit the site and start learning at https://www.toppicklanguages.com/
-
-## TopPick demo
-
-https://github.com/user-attachments/assets/a2d21e86-26be-4cc1-b36c-97bf31b7ab8b
+This public showcase documents TopPick and demonstrates how learners use it. The application source code is private.
